@@ -23,7 +23,7 @@ export default function ResumeSection() {
 
       <div className="h-[600px] w-full mt-6">
         <iframe
-          src="/assets/ErinSkiddsResume.pdf?v=9"
+          src="/assets/ErinSkiddsResume.pdf?v=11"
           className="w-full h-full border rounded border-[var(--border-color)]"
           title="Resume Preview"
         />
