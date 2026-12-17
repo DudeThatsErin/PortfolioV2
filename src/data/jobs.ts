@@ -13,7 +13,7 @@ export const jobs: Job[] = [
     title: "Full-Stack Software Engineer",
     company: "TogetherWork",
     startDate: "2026",
-    endDate: "Present",
+    endDate: "2026 [Laid off due to company restructuring]",
     responsibilities: [
       "Led end-to-end architecture and project execution for the Sigma Reporting Team delivering an updated landing page and adding Sigma Reports to the Togetherwork platform, enhancing user experience and functionality.",
       "Designed and built REST APIs from scratch using C#/.NET, handling throughput, reliability, and integration with existing systems.",
@@ -50,7 +50,7 @@ export const jobs: Job[] = [
     title: "Senior Front-End Software Engineer",
     company: "Hometown Hero",
     startDate: "2023",
-    endDate: "2024",
+    endDate: "2024 [Laid off due to company restructuring]",
     responsibilities: [
       "Reduced operating costs 40% by migrating eCommerce platform from Shopify to a custom Vue.js + Nuxt.js solution.",
       "Collaborated with the CTO and Backend PHP Developer to enhance backend plugins, aligning them with evolving business requirements during a transitional phase."
