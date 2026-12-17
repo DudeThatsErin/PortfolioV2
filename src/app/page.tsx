@@ -10,7 +10,7 @@ export default function Home() {
     "Backend: .NET, Node.js, REST APIs",
     "Testing & Validation: Playwright, Zod, Jest, Cypress",
     "Cloud & DevOps: AWS, Azure, Docker, Kubernetes, CI/CD",
-    "Databases: MySQL, Postgres, Redis, DynamoDB"
+    "Databases: SQL Server, MySQL, Postgres, Redis, DynamoDB"
   ];
 
   return (
@@ -21,7 +21,7 @@ export default function Home() {
         <h2 id="intro-section" className="visually-hidden">Introduction</h2>
         <p className="hello">Hello, my name is</p>
         <h2 className="name">Erin Skidds.</h2>
-      <p className="iam">I'm a <strong>Full-Stack Engineer</strong> with over 5 years of professional experience in bot/AI engineering and website/application development. I've built everything from bots/AI for large online communities to enterprise web applications and backend tools for companies like Payactiv and others that are used by millions.</p>
+      <p className="iam">I'm a <strong>Full-Stack Software Engineer</strong> with 6+ years of professional experience in bot/AI engineering and website/application development, along with 3+ years of professional enterprise development and leadership experience. I've built everything from bots/AI for large online communities to enterprise web applications and backend tools for companies like Payactiv, TogetherWork, and others that are used by millions in enterprise and consumer markets.</p>
 
         <div style={{ marginTop: '2rem' }}>
           <p style={{ marginBottom: '1rem' }}><strong>Technologies I have worked with:</strong></p>

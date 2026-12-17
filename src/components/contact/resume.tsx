@@ -8,13 +8,13 @@ export default function ResumeSection() {
       </p>
 
       <div className="flex gap-6 justify-center">
-        <a href="/assets/ErinSkiddsResume.pdf?v=9" download>
+        <a href="/assets/ErinSkiddsResume.pdf?v=11" download>
           <button className="px-4 py-2 border rounded border-[var(--accent-teal)] text-[var(--accent-teal)]">
             Download PDF
           </button>
         </a>
 
-        <a href="/assets/ErinSkiddsResume.docx?v=9" download>
+        <a href="/assets/ErinSkiddsResume.docx?v=11" download>
           <button className="px-4 py-2 border rounded border-[var(--accent-teal)] text-[var(--accent-teal)]">
             Download Word
           </button>
