@@ -30,7 +30,7 @@ export const jobs: Job[] = [
       "Architected mobile and web infrastructure from scratch as a founding engineer of the Austin, TX Branch, establishing standards for a React Native + Next.js platform serving 2M+ users.",
       "Led the architecture and development of a greenfield React Native + Next.js monorepo, using TypeScript and Tailwind, supporting three production applications across iOS, Android, and web.",
       "Shipped iOS and Android apps to App Store and Google Play, building CI/CD pipelines with Expo EAS that cut release cycle time by over 8 hours.",
-      "Designed and deployed CI/CD pipelines reducing deployment time from 8 hours to under 1 hour (<1 hour) and cutting release rollback incidents by 75%.",
+      "Designed and deployed CI/CD pipelines reducing deployment time from 8 hours to under 1 hour (<1 hour) and cutting release rollback incidents.",
       "Owned end-to-end production releases for iOS and ANdroid applications across the Apple App Store and Google Play, ensuring timely delivery of new features and bug fixes.",
     ]
   },
@@ -52,8 +52,10 @@ export const jobs: Job[] = [
     startDate: "2023",
     endDate: "2024 [Laid off due to company restructuring]",
     responsibilities: [
-      "Reduced operating costs 40% by migrating eCommerce platform from Shopify to a custom Vue.js + Nuxt.js solution.",
-      "Collaborated with the CTO and Backend PHP Developer to enhance backend plugins, aligning them with evolving business requirements during a transitional phase."
+      "Led migration of a large-scale eCommerce platform from Shopify to Vue.js + NuxtJS, reducing operational costs while significantly improving frontend performance and platform flexibility. ",
+      "Designed and implemented scalable frontend architecture patterns to support rapid feature development and long-term maintainability.",
+      "Partnered closely with leadership and backend engineers to evolve shared platform functionality and improve integration reliability. ",
+      "Improved application responsiveness, rendering performance, and user experience across high-traffic customer-facing workflows."
     ]
   },
   {
