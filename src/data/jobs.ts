@@ -34,17 +34,6 @@ export const jobs: Job[] = [
       "Owned end-to-end production releases for iOS and ANdroid applications across the Apple App Store and Google Play, ensuring timely delivery of new features and bug fixes.",
     ]
   },
-  // {
-  //   id: "tenderling",
-  //   title: "Full-Stack Software Engineer",
-  //   company: "Tenderling Design",
-  //   startDate: "2024",
-  //   endDate: "2024",
-  //   responsibilities: [
-  //     "Built websites for hotel brands like Hilton using WordPress, Roots/Sage and Alpine.js",
-  //     "Delivered ADA-compliant, responsive websites from Figma designs for hotel brands including Hilton, meeting WCAG 2.1 AA standards."
-  //   ]
-  // },
   {
     id: "hometown",
     title: "Senior Front-End Software Engineer",
