@@ -30,7 +30,7 @@ export const jobs: Job[] = [
       "Architected mobile and web infrastructure from scratch as a founding engineer of the Austin, TX Branch, establishing standards for a React Native + Next.js platform serving 2M+ users.",
       "Led the architecture and development of a greenfield React Native + Next.js monorepo, using TypeScript and Tailwind, supporting three production applications across iOS, Android, and web.",
       "Shipped iOS and Android apps to App Store and Google Play, building CI/CD pipelines with Expo EAS that cut release cycle time by over 8 hours.",
-      "Designed and deployed CI/CD pipelines reducing deployment time from 8 hours to under 1 hour (<1 hour) and cutting release rollback incidents.",
+      "Designed and deployed CI/CD pipelines reducing deployment time significantly and cutting release rollback incidents.",
       "Owned end-to-end production releases for iOS and ANdroid applications across the Apple App Store and Google Play, ensuring timely delivery of new features and bug fixes.",
     ]
   },
@@ -77,7 +77,7 @@ export const jobs: Job[] = [
     startDate: "2019",
     endDate: "2022",
     responsibilities: [
-      "Built Discord bots automating moderation for 10,000+ community members, reducing manual moderator workload by 80%.",
+      "Built Discord bots automating moderation for 10,000+ community members, reducing manual moderator workload significantly.",
       "Served as a Freelance Full-Stack Engineer for River & Reef Aquaculture, prior to transitioning into enterprise full-stack roles.",
       "Rebuilt TravelAgent360 on WordPress, increasing client acquisition by 35% through improved UX and SEO optimization."
     ]

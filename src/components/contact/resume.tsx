@@ -8,13 +8,13 @@ export default function ResumeSection() {
       </p>
 
       <div className="flex gap-6 justify-center">
-        <a href="/assets/ErinSkiddsResume.pdf?v=13" download>
+        <a href="/assets/ErinSkiddsResume.pdf?v=14" download>
           <button className="px-4 py-2 border rounded border-[var(--accent-teal)] text-[var(--accent-teal)]">
             Download PDF
           </button>
         </a>
 
-        <a href="/assets/ErinSkiddsResume.docx?v=13" download>
+        <a href="/assets/ErinSkiddsResume.docx?v=14" download>
           <button className="px-4 py-2 border rounded border-[var(--accent-teal)] text-[var(--accent-teal)]">
             Download Word
           </button>
@@ -23,7 +23,7 @@ export default function ResumeSection() {
 
       <div className="h-[600px] w-full mt-6">
         <iframe
-          src="/assets/ErinSkiddsResume.pdf?v=13"
+          src="/assets/ErinSkiddsResume.pdf?v=14"
           className="w-full h-full border rounded border-[var(--border-color)]"
           title="Resume Preview"
         />
