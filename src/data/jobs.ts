@@ -15,7 +15,7 @@ export const jobs: Job[] = [
     startDate: "2026",
     endDate: "2026 [Laid off due to company restructuring]",
     responsibilities: [
-      "Led end-to-end architecture and project execution for the Sigma Reporting Team delivering an updated landing page and adding Sigma Reports to the Togetherwork platform, enhancing user experience and functionality.",
+      "Led end-to-end system design for the Sigma Reporting Team, shipping an updated landing page and Sigma Reports in TogetherWork.",
       "Designed and built REST APIs from scratch using C#/.NET, handling throughput, reliability, and integration with existing systems.",
       "Partnered across product, QA, and engineering teams to establish technical standards, automated Playwright testing, and scalable deployment workflows."
     ]
@@ -27,7 +27,7 @@ export const jobs: Job[] = [
     startDate: "2024",
     endDate: "2026",
     responsibilities: [
-      "Architected mobile and web infrastructure from scratch as a founding engineer of the Austin, TX Branch, establishing standards for a React Native + Next.js platform serving 2M+ users.",
+      "Architected event-driven microservices and web infrastructure as a founding Austin engineer for a React Native + Next.js platform serving 2M+ users.",
       "Led the architecture and development of a greenfield React Native + Next.js monorepo, using TypeScript and Tailwind, supporting three production applications across iOS, Android, and web.",
       "Shipped iOS and Android apps to App Store and Google Play, building CI/CD pipelines with Expo EAS that cut release cycle time by over 8 hours.",
       "Designed and deployed CI/CD pipelines reducing deployment time significantly and cutting release rollback incidents.",
